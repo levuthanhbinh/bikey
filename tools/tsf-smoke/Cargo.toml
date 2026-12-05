@@ -11,7 +11,7 @@ publish = false
 
 [target.'cfg(windows)'.dependencies]
 bikey-tsf = { path = "../../platforms/windows" }
-windows-core = "=0.62.2"
+windows-core = "=0.101.0"
 
 [target.'cfg(windows)'.dependencies.windows]
 version = "=0.62.2"
